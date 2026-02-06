@@ -31,7 +31,7 @@ export function AboutSection() {
           >
             <div className="relative h-[500px] rounded-3xl overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+                src="/images/about.jpg"
                 alt="Бариста готовит кофе"
                 fill
                 className="object-cover"

@@ -23,19 +23,19 @@ function useIsMobile(breakpoint = 768) {
 const coffeeItems = [
   {
     text: "ЭСПРЕССО",
-    image: "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600"
+    image: "/images/espresso.jpg"
   },
   {
     text: "КАПУЧИНО",
-    image: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600"
+    image: "/images/cappuccino.jpg"
   },
   {
     text: "ЛАТТЕ",
-    image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600"
+    image: "/images/latte.jpg"
   },
   {
     text: "ДЕСЕРТЫ",
-    image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600"
+    image: "/images/desserts.jpg"
   }
 ];
 

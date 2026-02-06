@@ -6,32 +6,32 @@ import Image from "next/image"
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600",
+    src: "/images/gallery-1.jpg",
     alt: "Интерьер кофейни",
     size: "large",
   },
   {
-    src: "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400",
+    src: "/images/gallery-2.jpg",
     alt: "Латте-арт",
     size: "small",
   },
   {
-    src: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400",
+    src: "/images/gallery-3.jpg",
     alt: "Чашка кофе",
     size: "small",
   },
   {
-    src: "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600",
+    src: "/images/gallery-4.jpg",
     alt: "Уютный уголок",
     size: "large",
   },
   {
-    src: "https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=400",
+    src: "/images/gallery-5.jpg",
     alt: "Кофейные зёрна",
     size: "small",
   },
   {
-    src: "https://images.unsplash.com/photo-1498804103079-a6351b050096?w=400",
+    src: "/images/gallery-6.jpg",
     alt: "Бариста за работой",
     size: "small",
   },
