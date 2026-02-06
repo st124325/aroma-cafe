@@ -1,10 +1,24 @@
 "use client"
 
+import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import { Coffee, MapPin, Clock } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ShaderAnimation } from "@/components/ui/shader-animation"
 import { CircularRevealHeading } from "@/components/ui/circular-reveal-heading"
+
+function useIsMobile(breakpoint = 768) {
+  const [isMobile, setIsMobile] = useState(false)
+  
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < breakpoint)
+    checkMobile()
+    window.addEventListener("resize", checkMobile)
+    return () => window.removeEventListener("resize", checkMobile)
+  }, [breakpoint])
+  
+  return isMobile
+}
 
 const coffeeItems = [
   {
@@ -26,6 +40,8 @@ const coffeeItems = [
 ];
 
 export function HeroSection() {
+  const isMobile = useIsMobile()
+  
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden py-24">
       {/* Shader Background */}
@@ -49,16 +65,16 @@ export function HeroSection() {
               items={coffeeItems}
               centerText={
                 <div className="text-center">
-                  <Coffee className="h-10 w-10 mx-auto mb-2 text-amber-700" />
-                  <div className="text-2xl lg:text-3xl font-bold text-amber-900">
+                  <Coffee className={isMobile ? "h-6 w-6 mx-auto mb-1 text-amber-700" : "h-10 w-10 mx-auto mb-2 text-amber-700"} />
+                  <div className={isMobile ? "text-lg font-bold text-amber-900" : "text-2xl lg:text-3xl font-bold text-amber-900"}>
                     AROMA
                   </div>
-                  <div className="text-lg lg:text-xl font-medium text-amber-700">
+                  <div className={isMobile ? "text-sm font-medium text-amber-700" : "text-lg lg:text-xl font-medium text-amber-700"}>
                     CAFE
                   </div>
                 </div>
               }
-              size="lg"
+              size={isMobile ? "sm" : "lg"}
               theme="coffee"
             />
           </motion.div>

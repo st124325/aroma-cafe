@@ -1,10 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: 'export',
-  trailingSlash: true,
-  basePath: '/aroma-cafe',
-  assetPrefix: '/aroma-cafe/',
+  devIndicators: false,
   images: {
     unoptimized: true,
     remotePatterns: [
